@@ -1,0 +1,80 @@
+{
+  "sections": [
+    {
+      "text": "第一步：流程图展示。让我们看一下技术架构的完整流程。",
+      "visual_type": "manim",
+      "animation_type": "flowchart",
+      "animation_data": {
+        "title": "技术架构流程",
+        "steps": [
+          {"label": "数据采集", "subtitle": "从多渠道获取"},
+          {"label": "数据清洗", "subtitle": "去重与标准化"},
+          {"label": "模型推理", "subtitle": "AI 分析处理"}
+        ]
+      },
+      "image_role": "架构流程"
+    },
+    {
+      "text": "第二步：对比分析。两种方案各有优劣，我们来直观对比。",
+      "visual_type": "manim",
+      "animation_type": "comparison",
+      "animation_data": {
+        "title": "方案对比",
+        "left": {
+          "title": "方案A",
+          "items": ["成本低", "部署快", "维护简单"]
+        },
+        "right": {
+          "title": "方案B",
+          "items": ["性能强", "扩展好", "安全性高"]
+        }
+      },
+      "image_role": "方案对比"
+    },
+    {
+      "text": "第三步：列表展示。核心要点逐条梳理清楚。",
+      "visual_type": "manim",
+      "animation_type": "list",
+      "animation_data": {
+        "title": "五大核心要点",
+        "items": [
+          "用户体验优先",
+          "数据驱动决策",
+          "持续迭代优化",
+          "安全合规底线",
+          "成本效率平衡"
+        ]
+      },
+      "image_role": "核心要点"
+    },
+    {
+      "text": "第四步：转换关系。从旧模式到新模式的关键转变。",
+      "visual_type": "manim",
+      "animation_type": "transform",
+      "animation_data": {
+        "title": "模式转型",
+        "left": {"label": "传统模式", "subtitle": "人工处理"},
+        "right": {"label": "智能模式", "subtitle": "AI 驱动"},
+        "details": ["效率提升3倍", "错误率降低80%", "成本节省50%"]
+      },
+      "image_role": "模式转型"
+    },
+    {
+      "text": "第五步：辐射结构。核心能力向外延展覆盖各个场景。",
+      "visual_type": "manim",
+      "animation_type": "radial",
+      "animation_data": {
+        "title": "能力辐射",
+        "center": {"label": "AI 中台"},
+        "nodes": [
+          {"label": "搜索推荐"},
+          {"label": "内容生成"},
+          {"label": "智能客服"},
+          {"label": "风控审核"},
+          {"label": "数据分析"}
+        ]
+      },
+      "image_role": "能力辐射"
+    }
+  ]
+}

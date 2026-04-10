@@ -1,0 +1,108 @@
+{
+  "title": "为什么一夜之间大家都在做CLI",
+  "total_chars": 648,
+  "sections": [
+    {
+      "text": "GUI的时代，正在被CLI终结。",
+      "hook_style": "slam",
+      "visual_type": "ai_image",
+      "image_prompt": "信息图风格，深色背景。画面中央一个巨大的终端命令行窗口正在吞噬碎裂的GUI界面碎片，窗口内闪烁的绿色光标发出强烈光芒。周围散落着破碎的按钮、菜单栏和弹窗残骸。极简科技风格，高对比度，深暗色调配合荧光绿光效，竖屏构图。",
+      "image_role": "认知冲击"
+    },
+    {
+      "text": "过去二十年，所有软件都在比谁的界面更好看。按钮更圆、动画更丝滑、交互更直觉。但这一切，都是给人设计的。Agent不看界面。Agent读文本、写文本、调命令。GUI对它来说，是噪音。",
+      "visual_type": "manim",
+      "animation_type": "comparison",
+      "animation_data": {
+        "title": "GUI vs CLI：谁在用？",
+        "left": {"title": "GUI（为人设计）", "items": ["视觉界面", "鼠标点击", "依赖渲染引擎"], "color": "#999999"},
+        "right": {"title": "CLI（为Agent设计）", "items": ["纯文本交互", "命令直接调用", "零渲染成本"], "color": "#51cf66"}
+      },
+      "image_role": "认知断层"
+    },
+    {
+      "text": "Karpathy说得很直接：2026年，为Agent构建。产品设计的核心问题，不再是用户体验好不好。而是Agent能不能调用它。这不是升级，是换赛道。",
+      "visual_type": "manim",
+      "animation_type": "transform",
+      "animation_data": {
+        "title": "设计范式转移",
+        "left": {"label": "人机交互", "subtitle": "体验优先"},
+        "right": {"label": "模型系统交互", "subtitle": "可调用优先"},
+        "details": ["从用户体验到Agent体验", "从好看到好用"]
+      },
+      "image_role": "能力层"
+    },
+    {
+      "text": "为什么是CLI？四个字：天生适配。纯文本，Agent直接读写。管道组合，单个命令串成自动化引擎。零GUI成本，不需要渲染一个像素。即用即走，不用加载几千Token的协议定义。",
+      "visual_type": "manim",
+      "animation_type": "grid",
+      "animation_data": {
+        "title": "CLI 四大优势",
+        "items": [
+          {"label": "纯文本", "subtitle": "Agent直接读写", "icon": "📝"},
+          {"label": "管道组合", "subtitle": "命令串成引擎", "icon": "🔗"},
+          {"label": "零GUI成本", "subtitle": "不渲染一个像素", "icon": "⚡"},
+          {"label": "即用即走", "subtitle": "无协议膨胀", "icon": "🚀"}
+        ]
+      },
+      "image_role": "压缩认知空间"
+    },
+    {
+      "text": "有人说MCP协议也能做。数据不同意。CLI的调用成本是MCP的四分之一到三十二分之一。成功率：CLI百分之百，MCP百分之七十二。不是谁更好的问题，是碾压。",
+      "tts_text": "有人说MCP协议也能做。数据不同意。CLI的调用成本是MCP的四分之一到三十二分之一。成功率：CLI百分之百，MCP百分之七十二。不是谁更好的问题，是碾压。",
+      "visual_type": "manim",
+      "animation_type": "barchart",
+      "animation_data": {
+        "title": "CLI vs MCP",
+        "items": [
+          {"label": "CLI成功率", "value": 100, "color": "#51cf66"},
+          {"label": "MCP成功率", "value": 72, "color": "#ff6b6b"},
+          {"label": "CLI成本指数", "value": 10, "color": "#51cf66"},
+          {"label": "MCP成本指数", "value": 200, "color": "#ff6b6b"}
+        ]
+      },
+      "image_role": "专业压迫"
+    },
+    {
+      "text": "本质上，GUI是人类认知缺陷的补偿系统。你需要按钮，因为你记不住命令。你需要菜单，因为你不知道有什么功能。Agent没有这些缺陷。补偿系统对它来说，是多余的。",
+      "visual_type": "manim",
+      "animation_type": "typewriter",
+      "animation_data": {
+        "lines": ["GUI是人类缺陷的补偿。", "Agent没有这个缺陷。"]
+      },
+      "image_role": "认知翻转"
+    },
+    {
+      "text": "2026年3月，飞书开源了Lark CLI，钉钉开源了钉钉CLI。Google Workspace、Salesforce、Atlassian集体跟进。不是巧合，是集体觉醒。谁先被Agent调通，谁就留在牌桌上。",
+      "tts_text": "二零二六年三月，飞书开源了Lark CLI，钉钉开源了钉钉CLI。Google Workspace、Salesforce、Atlassian集体跟进。不是巧合，是集体觉醒。谁先被Agent调通，谁就留在牌桌上。",
+      "visual_type": "manim",
+      "animation_type": "timeline",
+      "animation_data": {
+        "title": "2026年3月：CLI集体爆发",
+        "events": [
+          {"year": "3.17", "label": "钉钉悟空平台", "detail": "全面CLI化改造"},
+          {"year": "3.19", "label": "飞书aily上线", "detail": "智能体平台"},
+          {"year": "3.27", "label": "钉钉CLI开源", "detail": "Apache-2.0"},
+          {"year": "3.28", "label": "飞书CLI开源", "detail": "MIT协议"}
+        ]
+      },
+      "image_role": "身份位移"
+    },
+    {
+      "text": "CLI正在成为Agent生态的核心接口。围绕它，所有主流平台都在重新定义自己的开放方式。不是谁做不做CLI的问题。是不做，就出局。",
+      "visual_type": "manim",
+      "animation_type": "radial",
+      "animation_data": {
+        "center": {"label": "CLI"},
+        "nodes": [{"label": "飞书"}, {"label": "钉钉"}, {"label": "Google"}, {"label": "Salesforce"}, {"label": "Atlassian"}]
+      },
+      "image_role": "不可逆感"
+    },
+    {
+      "text": "未来一年，不提供CLI接口的软件，会从Agent的工作流中彻底消失。不是被淘汰，是被跳过。",
+      "visual_type": "ai_image",
+      "image_prompt": "信息图风格，深色背景。画面展示一个巨大的终端命令行窗口占据画面中央，窗口中显示着无数条发光的命令行在快速滚动执行。窗口四周，灰暗的传统GUI应用图标正在溶解为数字粒子向外飘散消失。底部一行荧光绿文字闪烁。深暗科技风格，竖屏构图。",
+      "image_role": "锁死判断"
+    }
+  ]
+}

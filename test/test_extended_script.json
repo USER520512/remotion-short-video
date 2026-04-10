@@ -1,0 +1,132 @@
+{
+  "sections": [
+    {
+      "text": "流程图场景测试。",
+      "visual_type": "manim",
+      "animation_type": "flowchart",
+      "animation_data": {
+        "title": "技术架构",
+        "steps": [
+          {"label": "数据采集", "subtitle": "多渠道"},
+          {"label": "清洗处理"},
+          {"label": "模型推理", "subtitle": "AI分析"}
+        ]
+      },
+      "image_role": "流程图"
+    },
+    {
+      "text": "对比场景测试。",
+      "visual_type": "manim",
+      "animation_type": "comparison",
+      "animation_data": {
+        "title": "方案对比",
+        "left": {"title": "方案A", "items": ["成本低", "部署快"]},
+        "right": {"title": "方案B", "items": ["性能强", "扩展好"]}
+      },
+      "image_role": "对比"
+    },
+    {
+      "text": "列表场景测试。",
+      "visual_type": "manim",
+      "animation_type": "list",
+      "animation_data": {
+        "title": "核心要点",
+        "items": ["用户体验优先", "数据驱动", "持续迭代"]
+      },
+      "image_role": "列表"
+    },
+    {
+      "text": "转换场景测试。",
+      "visual_type": "manim",
+      "animation_type": "transform",
+      "animation_data": {
+        "left": {"label": "传统模式", "subtitle": "人工"},
+        "right": {"label": "智能模式", "subtitle": "AI"},
+        "details": ["效率3倍", "成本降50%"]
+      },
+      "image_role": "转换"
+    },
+    {
+      "text": "辐射场景测试。",
+      "visual_type": "manim",
+      "animation_type": "radial",
+      "animation_data": {
+        "title": "能力辐射",
+        "center": {"label": "AI中台"},
+        "nodes": [{"label": "搜索"}, {"label": "生成"}, {"label": "客服"}, {"label": "分析"}]
+      },
+      "image_role": "辐射"
+    },
+    {
+      "text": "柱状图场景测试。",
+      "visual_type": "manim",
+      "animation_type": "barchart",
+      "animation_data": {
+        "title": "季度营收增长",
+        "items": [
+          {"label": "Q1", "value": 120},
+          {"label": "Q2", "value": 280},
+          {"label": "Q3", "value": 350},
+          {"label": "Q4", "value": 510}
+        ]
+      },
+      "image_role": "柱状图"
+    },
+    {
+      "text": "时间线场景测试。",
+      "visual_type": "manim",
+      "animation_type": "timeline",
+      "animation_data": {
+        "title": "发展历程",
+        "events": [
+          {"year": "2020", "label": "项目启动", "detail": "种子轮融资"},
+          {"year": "2022", "label": "产品上线", "detail": "用户破百万"},
+          {"year": "2024", "label": "全面盈利", "detail": "估值10亿"}
+        ]
+      },
+      "image_role": "时间线"
+    },
+    {
+      "text": "打字机场景测试。",
+      "visual_type": "manim",
+      "animation_type": "typewriter",
+      "animation_data": {
+        "lines": [
+          "未来属于会用AI的人。",
+          "现在开始，永远不晚。"
+        ]
+      },
+      "image_role": "金句"
+    },
+    {
+      "text": "网格场景测试。",
+      "visual_type": "manim",
+      "animation_type": "grid",
+      "animation_data": {
+        "title": "六大优势",
+        "items": [
+          {"label": "速度快", "subtitle": "毫秒级响应"},
+          {"label": "成本低", "subtitle": "节省80%"},
+          {"label": "质量高", "subtitle": "超越人工"},
+          {"label": "可扩展", "subtitle": "弹性伸缩"},
+          {"label": "安全", "subtitle": "端到端加密"},
+          {"label": "易用", "subtitle": "零学习成本"}
+        ]
+      },
+      "image_role": "网格"
+    },
+    {
+      "text": "统计数字场景测试。",
+      "visual_type": "manim",
+      "animation_type": "stat",
+      "animation_data": {
+        "items": [
+          {"value": 500, "unit": "万+", "label": "累计用户"},
+          {"value": 99, "unit": "%", "label": "满意度"},
+          {"value": 365, "unit": "天", "label": "持续运行"}
+        ]
+      },
+      "image_role": "统计"
+    }
+  ]
+}

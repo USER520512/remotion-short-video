@@ -1,0 +1,108 @@
+{
+  "title": "别再卷模型了，2026年Agent的胜负手在Harness",
+  "total_chars": 652,
+  "sections": [
+    {
+      "text": "卷模型的时代，已经结束了。",
+      "hook_style": "slam",
+      "visual_type": "ai_image",
+      "image_prompt": "信息图风格，深色背景。画面中央一个巨大的发光芯片正在碎裂瓦解，碎片向四周飞散。芯片上方浮现一个由代码和齿轮构成的操作系统层架构图，发出蓝绿色光芒，象征着新的竞争层级正在取代旧的模型竞赛。周围散落着各种AI模型Logo的灰色残影。极简科技风格，高对比度，深暗色调配合冷色光效，竖屏构图。",
+      "image_role": "认知冲击"
+    },
+    {
+      "text": "过去三年，所有人都在比谁的模型更大、更强、更聪明。但真正落地的Agent项目，没有一个是靠模型赢的。有Harness的团队，Agent稳定交付。没有Harness的，Demo永远到不了生产。",
+      "visual_type": "manim",
+      "animation_type": "comparison",
+      "animation_data": {
+        "title": "Agent 落地的真实差距",
+        "left": {"title": "有 Harness", "items": ["上下文持续管理", "自动纠错与回退", "工具安全调用"], "color": "#51cf66"},
+        "right": {"title": "没有 Harness", "items": ["上下文随机丢失", "一次出错全崩", "工具调用失控"], "color": "#ff6b6b"}
+      },
+      "image_role": "认知断层"
+    },
+    {
+      "text": "Harness是什么？一句话：Agent的操作系统。模型是CPU，上下文窗口是内存，Harness决定模型看到什么、能做什么、出错了怎么办。竞争的主语，已经从模型换成了基础设施。",
+      "visual_type": "manim",
+      "animation_type": "transform",
+      "animation_data": {
+        "title": "竞争主语切换",
+        "left": {"label": "模型能力竞赛", "subtitle": "参数 / 基准分"},
+        "right": {"label": "Harness工程竞赛", "subtitle": "可靠性 / 可控性"},
+        "details": ["模型是CPU", "Harness是操作系统"]
+      },
+      "image_role": "能力层"
+    },
+    {
+      "text": "Harness有三层。第一层，上下文工程：跨会话记忆、知识注入、Skills系统。第二层，质量护栏：自动测试、策略审计、人类干预点。第三层，编排引擎：反馈循环、模型回退、生命周期管理。",
+      "visual_type": "manim",
+      "animation_type": "radial",
+      "animation_data": {
+        "title": "Harness 三层架构",
+        "center": {"label": "Harness"},
+        "nodes": [{"label": "上下文工程"}, {"label": "知识注入"}, {"label": "质量护栏"}, {"label": "策略审计"}, {"label": "编排引擎"}, {"label": "反馈循环"}]
+      },
+      "image_role": "压缩认知空间"
+    },
+    {
+      "text": "Vercel的数据最直接。他们把Agent工具从十五个砍到两个，准确率从百分之八十涨到百分之百，Token消耗降了百分之三十七，速度快了三点五倍。不是模型变强了，是Harness做对了。",
+      "tts_text": "Vercel的数据最直接。他们把Agent工具从十五个砍到两个，准确率从百分之八十涨到百分之百，Token消耗降了百分之三十七，速度快了三点五倍。不是模型变强了，是Harness做对了。",
+      "visual_type": "manim",
+      "animation_type": "stat",
+      "animation_data": {
+        "items": [
+          {"value": 100, "unit": "%", "label": "准确率"},
+          {"value": 37, "unit": "%↓", "label": "Token消耗"},
+          {"value": 350, "unit": "%↑", "label": "速度提升"}
+        ]
+      },
+      "image_role": "专业压迫"
+    },
+    {
+      "text": "模型是大宗商品。Harness才是护城河。Manus被Meta用二十亿美金收购，核心资产不是模型，是他们重建了五次的Harness架构。每一次重建，都在做减法。",
+      "tts_text": "模型是大宗商品。Harness才是护城河。Manus被Meta用二十亿美金收购，核心资产不是模型，是他们重建了五次的Harness架构。每一次重建，都在做减法。",
+      "visual_type": "manim",
+      "animation_type": "typewriter",
+      "animation_data": {
+        "lines": ["模型是大宗商品。", "Harness才是护城河。"]
+      },
+      "image_role": "认知翻转"
+    },
+    {
+      "text": "资本已经投票了。2025年，Agent领域融资超过三百笔，总额突破八十亿美元。钱不再流向模型层，而是涌向Harness基础设施。",
+      "tts_text": "资本已经投票了。二零二五年，Agent领域融资超过三百笔，总额突破八十亿美元。钱不再流向模型层，而是涌向Harness基础设施。",
+      "visual_type": "manim",
+      "animation_type": "barchart",
+      "animation_data": {
+        "title": "2025 Agent融资方向",
+        "items": [
+          {"label": "Harness层", "value": 520, "color": "#51cf66"},
+          {"label": "模型层", "value": 180, "color": "#ff6b6b"},
+          {"label": "应用层", "value": 100, "color": "#ffd43b"}
+        ]
+      },
+      "image_role": "身份位移"
+    },
+    {
+      "text": "四个巨头已经全面卡位。OpenAI推出Operator抢执行层，Anthropic用MCP协议锁协议层，微软把Agent嵌进全家桶做企业锁定，腾讯升级TokenHub抢国内入口。",
+      "visual_type": "manim",
+      "animation_type": "grid",
+      "animation_data": {
+        "title": "巨头 Harness 卡位战",
+        "items": [
+          {"label": "OpenAI", "subtitle": "Operator执行层", "icon": "🤖"},
+          {"label": "Anthropic", "subtitle": "MCP协议层", "icon": "🔗"},
+          {"label": "Microsoft", "subtitle": "Azure全家桶锁定", "icon": "☁️"},
+          {"label": "腾讯", "subtitle": "TokenHub入口", "icon": "🏛️"}
+        ]
+      },
+      "image_role": "不可逆感"
+    },
+    {
+      "text": "没有Harness的Agent，永远只是一个Demo。给你的Agent搭操作系统，这是2026年唯一重要的事。",
+      "tts_text": "没有Harness的Agent，永远只是一个Demo。给你的Agent搭操作系统，这是二零二六年唯一重要的事。",
+      "visual_type": "ai_image",
+      "image_prompt": "信息图风格，深色背景。画面展示一个宏大的分层操作系统架构图，底层是发光的CPU芯片代表模型层，中间是蓝绿色发光的齿轮和管道代表Harness编排层，顶层是多个发光的Agent节点在有序运作。整体呈金字塔形，Harness层最为醒目。深暗科技风格，蓝绿色主色调，竖屏构图。",
+      "image_role": "锁死判断"
+    }
+  ]
+}
